@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechZone Store | Transaksi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="logo">
+
+<img src="img/logo.png" alt="Logo">
+
+<h2>TechZone Store</h2>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a class="active" href="transaksi.html">Transaksi</a></li>
+
+<li><a href="daftar.html">Daftar Transaksi</a></li>
+
+<li><a href="profil.html">Profil</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- ===================== -->
+
+<section class="transaction-page">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Form Transaksi</h2>
+
+<p>
+
+Silakan lengkapi data transaksi di bawah ini.
+
+</p>
+
+</div>
+
+<div class="transaction-card">
+
+<form id="formTransaksi">
+
+<div class="input-group">
+
+<label>Nama Pembeli</label>
+
+<input
+type="text"
+id="nama"
+placeholder="Masukkan nama pembeli">
+
+</div>
+
+<div class="input-group">
+
+<label>Nama Barang</label>
+
+<select id="barang">
+
+<option value="">-- Pilih Barang --</option>
+
+<option>Mechanical Keyboard RGB</option>
+
+<option>Wireless Mouse</option>
+
+<option>Gaming Headset</option>
+
+<option>24 Inch Monitor</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Jumlah Barang</label>
+
+<input
+type="number"
+id="jumlah"
+placeholder="Masukkan jumlah">
+
+</div>
+
+<div class="input-group">
+
+<label>Kategori</label>
+
+<select id="kategori">
+
+<option value="">-- Pilih Kategori --</option>
+
+<option>Keyboard</option>
+
+<option>Mouse</option>
+
+<option>Headset</option>
+
+<option>Monitor</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Tanggal Transaksi</label>
+
+<input
+type="date"
+id="tanggal">
+
+</div>
+
+<div class="input-group">
+
+<label>Metode Pembayaran</label>
+
+<select id="pembayaran">
+
+<option value="">-- Pilih Metode --</option>
+
+<option>Transfer Bank</option>
+
+<option>QRIS</option>
+
+<option>E-Wallet</option>
+
+<option>Cash</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Catatan</label>
+
+<textarea
+id="catatan"
+rows="5"
+placeholder="Tambahkan catatan apabila diperlukan"></textarea>
+
+</div>
+
+<div class="button-area">
+
+<button
+type="submit"
+class="btn">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Simpan Transaksi
+
+</button>
+
+<a
+href="daftar.html"
+class="btn-small">
+
+<i class="fa-solid fa-table"></i>
+
+Daftar Transaksi
+
+</a>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container footer-container">
+
+<div class="footer-about">
+
+<h2>TechZone Store</h2>
+
+<p>
+
+Website penjualan perlengkapan teknologi modern.
+
+</p>
+
+</div>
+
+<div class="footer-menu">
+
+<h3>Menu</h3>
+
+<ul>
+
+<li><a href="index.html">Beranda</a></li>
+
+<li><a href="transaksi.html">Transaksi</a></li>
+
+<li><a href="daftar.html">Daftar</a></li>
+
+<li><a href="profil.html">Profil</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-contact">
+
+<h3>Kontak</h3>
+
+<p>Email : info@techzonestore.com</p>
+
+<p>WhatsApp : 0812-3456-7890</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>
+
+© 2026 TechZone Store
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="js/validasi.js"></script>
+
+</body>
+
+</html>

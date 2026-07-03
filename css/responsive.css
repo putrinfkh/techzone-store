@@ -1,0 +1,262 @@
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media screen and (max-width:1024px){
+
+.container{
+
+    width:92%;
+
+}
+
+/* HERO */
+
+.hero h1{
+
+    font-size:50px;
+
+}
+
+.hero p{
+
+    width:85%;
+
+}
+
+/* PRODUCT */
+
+.product-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/* STEP */
+
+.steps-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/* ADVANTAGE */
+
+.advantages-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/* STAT */
+
+.statistik .container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/* FOOTER */
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media screen and (max-width:768px){
+.dashboard-card{
+
+padding:25px;
+
+}
+
+.summary-box{
+
+grid-template-columns:1fr;
+
+}
+
+header .container{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:18px;
+
+}
+
+.hero{
+
+    height:80vh;
+
+}
+
+.hero h1{
+
+    font-size:40px;
+
+}
+
+.hero p{
+
+    width:100%;
+
+    font-size:16px;
+
+}
+
+.btn{
+
+    padding:13px 28px;
+
+}
+
+.product{
+
+    padding:70px 0;
+
+}
+
+.product-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.steps-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.advantages-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.statistik .container{
+
+    grid-template-columns:1fr;
+
+}
+
+.section-title h2{
+
+    font-size:32px;
+
+}
+
+.footer-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.logo h2{
+
+    font-size:20px;
+
+}
+
+}
+
+/* ==========================================
+   RESPONSIVE HP KECIL
+========================================== */
+
+@media screen and (max-width:480px){
+
+.logo img{
+
+    width:45px;
+
+}
+
+.hero h1{
+
+    font-size:32px;
+
+}
+
+.welcome{
+
+    font-size:16px;
+
+}
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+.stat-box{
+
+    padding:25px;
+
+}
+
+.product-info{
+
+    padding:20px;
+
+}
+
+.step-card{
+
+    padding:25px;
+
+}
+
+.advantage-box{
+
+    padding:25px;
+
+}
+
+.btn{
+
+    width:100%;
+
+}
+
+.btn-small{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+footer{
+
+    text-align:center;
+
+}
+
+}
